@@ -83,7 +83,7 @@ CREATE TABLE tokens (
 con = DriverManager.getConnection(
     "jdbc:mysql://localhost:3307/digital_token",
     "root",      // your username
-    "root"       // your password
+    "pass"       // your password
 );
 ```
 
@@ -169,12 +169,7 @@ java -cp ".;mysql-connector-java-8.x.x.jar" Backend.Main
 
 ## 👨‍💻 Author
 
-**[Your Name]**  
-[Your College / Institution]  
-[Your Email or LinkedIn]
+**Rushikesh Bhagat**  
 
 ---
 
-## 📄 License
-
-This project is open-source and available under the [MIT License](LICENSE).
